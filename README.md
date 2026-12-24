@@ -41,7 +41,7 @@ The credential links below are retained from my original portfolio so visitors c
 
 | Area | Credential (click to verify) |
 |---|---|
-| Cybersecurity | [Cisco Support Technician Cybersecurity (CCST Cybersecurity)](https://www.credly.com/badges/9392f6e9-9379-4aa0-a7e8-4509aacd005f/public_url)| [IT Specialist – Cybersecurity](https://www.credly.com/badges/b3207f25-09a6-4a26-9eda-2bb5d39fcc38/public_url) |
+| Cybersecurity | [Cisco Support Technician Cybersecurity (CCST Cybersecurity)](https://www.credly.com/badges/9392f6e9-9379-4aa0-a7e8-4509aacd005f/public_url);[IT Specialist – Cybersecurity](https://www.credly.com/badges/b3207f25-09a6-4a26-9eda-2bb5d39fcc38/public_url) |
 | Network Security | [IT Specialist – Network Security](https://www.credly.com/badges/7abb7c5f-0f2c-4607-9938-5db986f7b96f/public_url) |
 | Cloud | [Microsoft Certified – Azure Fundamentals](https://www.credly.com/badges/d477577a-dc5e-46dc-8dbd-7be25b5a33ce/public_url) |
 | Cloud | [MTA – Cloud Fundamentals](https://www.credly.com/badges/0bbeec6d-9645-4ee8-9e16-a4b1954b113e/public_url) |

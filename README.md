@@ -56,7 +56,7 @@ For collaboration or project inquiries, contact me through my GitHub profile.
 
 ## 🌴 A Little About Me
 
-I'm known among colleagues as the “Energizer Bunny” — always learning, building, and looking for ways to improve. My ideal workspace is somewhere near the beach, with a laptop open and a new technical challenge to solve.
+I'm known among colleagues as the “Energizer Bunny” — always learning, building, and looking for ways to improve. My ideal workspace is somewhere near the beach or on the airplane, with a laptop open and a new technical challenge to solve.
 
 ---
 
